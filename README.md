@@ -189,9 +189,9 @@ Endpoint مربوط به وضعیت سیستم امکان دریافت وضعی�
 
 اگر به توسعه **داشبوردهای هوش مصنوعی، OCR، TTS، ASR، APIهای پردازشی یا سیستم‌های پردازش چندرسانه‌ای** نیاز دارید:
 
-[ثبت سفارش پروژه](https://YOUR-PORTFOLIO-DOMAIN.ir/contact)
+[ثبت سفارش پروژه](https://amiryousefimehr.ir/request-project)
 
 ## مشاهده نمونه‌کارهای بیشتر
 
-[مشاهده رزومه و نمونه‌کارهای من](https://YOUR-PORTFOLIO-DOMAIN.ir)
+[مشاهده رزومه و نمونه‌کارهای من](https://amiryousefimehr.ir)
 
